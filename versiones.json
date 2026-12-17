@@ -31,14 +31,14 @@
     "cambios": "Caras + motores SG90/MG996R. Botones Galería y Capturar encima del vídeo y puntero 🖱️ para ver las ayudas en el móvil, casilla con/sin motor y estado del motor"
   },
   "tablero31_2": {
-    "version": "V_31_7_8",
+    "version": "V_31_7_9",
     "fecha": "17/12/2026",
-    "cambios": "Emisor infrarrojo (GPIO 47): códigos IR de encendido y apagado en cada botón (Asignación Touch)"
+    "cambios": "Botones para abrir los otros tableros (piloto verde/rojo) y piloto + IP en cada cámara; emisor infrarrojo en cada botón"
   },
   "tablero-223": {
-    "version": "V_31_5_6_9-223",
+    "version": "V_31_5_6_10-223",
     "fecha": "17/12/2026",
-    "cambios": "Emisor infrarrojo (GPIO 47): códigos IR de encendido y apagado en cada botón (Asignación Touch)"
+    "cambios": "Botones para abrir los otros tableros (piloto verde/rojo) y piloto + IP en cada cámara; emisor infrarrojo en cada botón"
   },
   "receptor_4reles": {
     "version": "4R v2.4",
