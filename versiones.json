@@ -36,7 +36,7 @@
     "cambios": "Emisor infrarrojo (GPIO 47): códigos IR de encendido y apagado en cada botón (Asignación Touch)"
   },
   "tablero-223": {
-    "version": "V_31_5_6_8-223",
+    "version": "V_31_5_6_9-223",
     "fecha": "17/12/2026",
     "cambios": "Emisor infrarrojo (GPIO 47): códigos IR de encendido y apagado en cada botón (Asignación Touch)"
   },
