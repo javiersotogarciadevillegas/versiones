@@ -11,9 +11,9 @@
     "cambios": "Con motores SG90/MG996R. Botones Galería y Capturar encima del vídeo y puntero 🖱️ para ver las ayudas en el móvil, casilla con/sin motor y estado del motor"
   },
   "cam1_ov3660": {
-    "version": "v1.14",
-    "fecha": "16/12/2026",
-    "cambios": "Botones Galería y Capturar junto al vídeo, casilla con/sin motor, estado del motor y puntero 🖱️ para ver las ayudas en el móvil"
+    "version": "v1.15",
+    "fecha": "19/12/2026",
+    "cambios": "Pilotos 🚨 PIR y 🔔 zumbador debajo del círculo de Telegram (verde activado, gris apagado, naranja = movimiento ahora)"
   },
   "esp32cam": {
     "version": "v1.2-esp32cam",
