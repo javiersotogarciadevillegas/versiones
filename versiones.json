@@ -11,9 +11,9 @@
     "cambios": "PIR: une los cortes cortos de la señal al mismo pulso (contando solo el tiempo en alto), luz amarilla = chispazo de ruido, contador de cortes y ayudas con ejemplos"
   },
   "cam1_ov3660": {
-    "version": "v1.16.3",
+    "version": "v1.17",
     "fecha": "19/12/2026",
-    "cambios": "PIR con casilla «señal a trozos»; pestañas de Configuración y OTA con el nombre de cada cámara (ya no «CAM 100» en todas)"
+    "cambios": "🔧 Página «Probar componentes» (PIR con gráfica de la señal, DHT22, zumbador, LED, SD, cámara, motores, altavoz, micrófono y Telegram, con JSON) y PIR otra vez como en la v1.16"
   },
   "esp32cam": {
     "version": "v1.4-esp32cam",
