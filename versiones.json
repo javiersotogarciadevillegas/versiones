@@ -11,9 +11,9 @@
     "cambios": "PIR: une los cortes cortos de la señal al mismo pulso (contando solo el tiempo en alto), luz amarilla = chispazo de ruido, contador de cortes y ayudas con ejemplos"
   },
   "cam1_ov3660": {
-    "version": "v1.16.1",
+    "version": "v1.16.2",
     "fecha": "19/12/2026",
-    "cambios": "PIR: une los cortes cortos de la señal al mismo pulso (contando solo el tiempo en alto), luz amarilla = chispazo de ruido, contador de cortes y ayudas con ejemplos"
+    "cambios": "PIR: casilla «Sensor con la señal a trozos» (mide del primer chispazo al último) para sensores que dan el aviso a trozos"
   },
   "esp32cam": {
     "version": "v1.4-esp32cam",
