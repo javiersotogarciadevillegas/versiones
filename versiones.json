@@ -11,9 +11,9 @@
     "cambios": "PIR: une los cortes cortos de la señal al mismo pulso (contando solo el tiempo en alto), luz amarilla = chispazo de ruido, contador de cortes y ayudas con ejemplos"
   },
   "cam1_ov3660": {
-    "version": "v1.17",
-    "fecha": "19/12/2026",
-    "cambios": "🔧 Página «Probar componentes» (PIR con gráfica de la señal, DHT22, zumbador, LED, SD, cámara, motores, altavoz, micrófono y Telegram, con JSON) y PIR otra vez como en la v1.16"
+    "version": "v1.18",
+    "fecha": "20/12/2026",
+    "cambios": "🔌 PIR: resistencia interna del pin elegible (ninguna para el AM312) y señal invertida, en Configuración y en Probar componentes"
   },
   "esp32cam": {
     "version": "v1.4-esp32cam",
