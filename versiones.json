@@ -11,9 +11,9 @@
     "cambios": "Pilotos 🚨 PIR y 🔔 zumbador debajo del círculo de Telegram (verde activado, gris apagado, naranja = movimiento ahora)"
   },
   "cam1_ov3660": {
-    "version": "v1.15",
+    "version": "v1.16",
     "fecha": "19/12/2026",
-    "cambios": "Pilotos 🚨 PIR y 🔔 zumbador debajo del círculo de Telegram (verde activado, gris apagado, naranja = movimiento ahora)"
+    "cambios": "PIR: une los cortes cortos de la señal al mismo pulso, luz amarilla = chispazo de ruido, contador de cortes y ayudas con ejemplos"
   },
   "esp32cam": {
     "version": "v1.3-esp32cam",
