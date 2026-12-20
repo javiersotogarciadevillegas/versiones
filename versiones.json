@@ -1,34 +1,34 @@
 {
   "_nota": "Última versión de cada placa. Lo leen las páginas web de las placas para avisar de que hay una versión nueva. Solo números de versión: nada de código ni contraseñas. Cada cámara tiene su propia clave (desde el 16/12/2026).",
   "cam1": {
-    "version": "v1.7",
-    "fecha": "19/12/2026",
-    "cambios": "PIR: une los cortes cortos de la señal al mismo pulso (contando solo el tiempo en alto), luz amarilla = chispazo de ruido, contador de cortes y ayudas con ejemplos"
+    "version": "v1.8",
+    "fecha": "20/12/2026",
+    "cambios": "Probar componentes (/probar), resistencia del pin del PIR (Ninguna para el AM312) y señal invertida, botón ❓ AYUDA que abre el manual nuevo"
   },
   "cam1_motor": {
-    "version": "v1.15",
-    "fecha": "19/12/2026",
-    "cambios": "PIR: une los cortes cortos de la señal al mismo pulso (contando solo el tiempo en alto), luz amarilla = chispazo de ruido, contador de cortes y ayudas con ejemplos"
+    "version": "v1.16",
+    "fecha": "20/12/2026",
+    "cambios": "Probar componentes (/probar), resistencia del pin del PIR (Ninguna para el AM312) y señal invertida, botón ❓ AYUDA que abre el manual nuevo"
   },
   "cam1_ov3660": {
-    "version": "v1.18",
+    "version": "v1.18.2",
     "fecha": "20/12/2026",
-    "cambios": "🔌 PIR: resistencia interna del pin elegible (ninguna para el AM312) y señal invertida, en Configuración y en Probar componentes"
+    "cambios": "Probar componentes (/probar), resistencia del pin del PIR (Ninguna para el AM312) y señal invertida, botón ❓ AYUDA que abre el manual nuevo"
   },
   "esp32cam": {
-    "version": "v1.4-esp32cam",
-    "fecha": "19/12/2026",
-    "cambios": "PIR: une los cortes cortos de la señal al mismo pulso (contando solo el tiempo en alto), luz amarilla = chispazo de ruido, contador de cortes y ayudas con ejemplos"
+    "version": "v1.5-esp32cam",
+    "fecha": "20/12/2026",
+    "cambios": "Probar componentes (/probar), resistencia del pin del PIR (Ninguna para el AM312) y señal invertida, botón ❓ AYUDA que abre el manual nuevo"
   },
   "cam1_facial": {
-    "version": "v2.19",
-    "fecha": "19/12/2026",
-    "cambios": "PIR: une los cortes cortos de la señal al mismo pulso (contando solo el tiempo en alto), luz amarilla = chispazo de ruido, contador de cortes y ayudas con ejemplos"
+    "version": "v2.20",
+    "fecha": "20/12/2026",
+    "cambios": "Probar componentes (/probar), resistencia del pin del PIR (Ninguna para el AM312) y señal invertida, botón ❓ AYUDA que abre el manual nuevo"
   },
   "cam1_facial_motor": {
-    "version": "v2.27",
-    "fecha": "19/12/2026",
-    "cambios": "PIR: une los cortes cortos de la señal al mismo pulso (contando solo el tiempo en alto), luz amarilla = chispazo de ruido, contador de cortes y ayudas con ejemplos"
+    "version": "v2.28",
+    "fecha": "20/12/2026",
+    "cambios": "Probar componentes (/probar), resistencia del pin del PIR (Ninguna para el AM312) y señal invertida, botón ❓ AYUDA que abre el manual nuevo"
   },
   "tablero31_2": {
     "version": "V_31_8_0",
