@@ -31,14 +31,14 @@
     "cambios": "Probar componentes (/probar), resistencia del pin del PIR (Ninguna para el AM312) y señal invertida, botón ❓ AYUDA que abre el manual nuevo"
   },
   "tablero31_2": {
-    "version": "V_31_9_3",
+    "version": "V_31_9_4",
     "fecha": "20/12/2026",
-    "cambios": "❓ Botón AYUDA en la pantalla principal, manual al día y 🔀 Tablero 2: 18 botones más (B19-B36) con ESP-NOW, RF o infrarrojo a elegir; manual con fecha; 6 cámaras iguales (botón y puerto también en la 5 y la 6); monitor también fuera de casa y botón 📺 MONITOR en la pantalla principal"
+    "cambios": "❓ Botón AYUDA en la pantalla principal, manual al día y 🔀 Tablero 2: 18 botones más (B19-B36) con ESP-NOW, RF o infrarrojo a elegir; manual con fecha; 8 cámaras iguales con puertos del router según la IP; monitor también fuera de casa y botón 📺 MONITOR en la pantalla principal"
   },
   "tablero-223": {
-    "version": "V_31_5_8_3-223",
+    "version": "V_31_5_8_4-223",
     "fecha": "20/12/2026",
-    "cambios": "❓ Botón AYUDA en la pantalla principal, manual al día y 🔀 Tablero 2: 18 botones más (B19-B36) con ESP-NOW, RF o infrarrojo a elegir; manual con fecha; 6 cámaras iguales (botón y puerto también en la 5 y la 6); monitor también fuera de casa y botón 📺 MONITOR en la pantalla principal"
+    "cambios": "❓ Botón AYUDA en la pantalla principal, manual al día y 🔀 Tablero 2: 18 botones más (B19-B36) con ESP-NOW, RF o infrarrojo a elegir; manual con fecha; 8 cámaras iguales con puertos del router según la IP; monitor también fuera de casa y botón 📺 MONITOR en la pantalla principal"
   },
   "receptor_4reles": {
     "version": "4R v2.4",
