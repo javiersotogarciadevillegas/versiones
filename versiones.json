@@ -31,14 +31,14 @@
     "cambios": "Probar componentes (/probar), resistencia del pin del PIR (Ninguna para el AM312) y señal invertida, botón ❓ AYUDA que abre el manual nuevo"
   },
   "tablero31_2": {
-    "version": "V_31_9_0",
+    "version": "V_31_9_1",
     "fecha": "20/12/2026",
-    "cambios": "❓ Botón AYUDA en la pantalla principal, manual al día y 🔀 Tablero 2: 18 botones más (B19-B36) con ESP-NOW, RF o infrarrojo a elegir"
+    "cambios": "❓ Botón AYUDA en la pantalla principal, manual al día y 🔀 Tablero 2: 18 botones más (B19-B36) con ESP-NOW, RF o infrarrojo a elegir; manual con la fecha en el nombre (manual_tablero_20261220.html)"
   },
   "tablero-223": {
-    "version": "V_31_5_8_0-223",
+    "version": "V_31_5_8_1-223",
     "fecha": "20/12/2026",
-    "cambios": "❓ Botón AYUDA en la pantalla principal, manual al día y 🔀 Tablero 2: 18 botones más (B19-B36) con ESP-NOW, RF o infrarrojo a elegir"
+    "cambios": "❓ Botón AYUDA en la pantalla principal, manual al día y 🔀 Tablero 2: 18 botones más (B19-B36) con ESP-NOW, RF o infrarrojo a elegir; manual con la fecha en el nombre (manual_tablero_20261220.html)"
   },
   "receptor_4reles": {
     "version": "4R v2.4",
