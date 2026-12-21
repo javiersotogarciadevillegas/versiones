@@ -31,14 +31,14 @@
     "cambios": "💓 Latido cada minuto al tablero (avisa si la cámara se cuelga o se apaga) y 🔁 aviso al arrancar con el motivo; para la app Red Local v3"
   },
   "tablero31_2": {
-    "version": "V_31_11_0",
+    "version": "V_31_12_0",
     "fecha": "21/12/2026",
-    "cambios": "🔔 Avisos completos: botones con quién los cambió (touch, web, Alexa, mando, escena), escenas, cámara colgada / reiniciada, todas apagadas, RAM baja y WiFi; lista de cámaras para el filtro de la app"
+    "cambios": "📧 Correo de avisos (Gmail, hasta 3 destinatarios, casillas, agrupados, máx. 100/día) y orden /botonPon para los botones de las notificaciones de la app v4"
   },
   "tablero-223": {
-    "version": "V_31_5_10_0-223",
+    "version": "V_31_5_11_0-223",
     "fecha": "21/12/2026",
-    "cambios": "🔔 Avisos completos: botones con quién los cambió (touch, web, Alexa, mando, escena), escenas, cámara colgada / reiniciada, todas apagadas, RAM baja y WiFi; lista de cámaras para el filtro de la app"
+    "cambios": "📧 Correo de avisos (Gmail, hasta 3 destinatarios, casillas, agrupados, máx. 100/día) y orden /botonPon para los botones de las notificaciones de la app v4"
   },
   "receptor_4reles": {
     "version": "4R v2.4",
