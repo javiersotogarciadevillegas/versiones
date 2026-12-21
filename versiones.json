@@ -1,44 +1,44 @@
 {
   "_nota": "Última versión de cada placa. Lo leen las páginas web de las placas para avisar de que hay una versión nueva. Solo números de versión: nada de código ni contraseñas. Cada cámara tiene su propia clave (desde el 16/12/2026).",
   "cam1": {
-    "version": "v1.9",
+    "version": "v1.10",
     "fecha": "21/12/2026",
-    "cambios": "📲 Aviso de movimiento al tablero por ESP-NOW: el tablero lo guarda en su buzón y la app Red Local del móvil saca la notificación"
+    "cambios": "💓 Latido cada minuto al tablero (avisa si la cámara se cuelga o se apaga) y 🔁 aviso al arrancar con el motivo; para la app Red Local v3"
   },
   "cam1_motor": {
-    "version": "v1.17",
+    "version": "v1.18",
     "fecha": "21/12/2026",
-    "cambios": "📲 Aviso de movimiento al tablero por ESP-NOW: el tablero lo guarda en su buzón y la app Red Local del móvil saca la notificación"
+    "cambios": "💓 Latido cada minuto al tablero (avisa si la cámara se cuelga o se apaga) y 🔁 aviso al arrancar con el motivo; para la app Red Local v3"
   },
   "cam1_ov3660": {
-    "version": "v1.19",
+    "version": "v1.20",
     "fecha": "21/12/2026",
-    "cambios": "📲 Aviso de movimiento al tablero por ESP-NOW: el tablero lo guarda en su buzón y la app Red Local del móvil saca la notificación"
+    "cambios": "💓 Latido cada minuto al tablero (avisa si la cámara se cuelga o se apaga) y 🔁 aviso al arrancar con el motivo; para la app Red Local v3"
   },
   "esp32cam": {
-    "version": "v1.6-esp32cam",
+    "version": "v1.7-esp32cam",
     "fecha": "21/12/2026",
-    "cambios": "📲 Aviso de movimiento al tablero por ESP-NOW: el tablero lo guarda en su buzón y la app Red Local del móvil saca la notificación"
+    "cambios": "💓 Latido cada minuto al tablero (avisa si la cámara se cuelga o se apaga) y 🔁 aviso al arrancar con el motivo; para la app Red Local v3"
   },
   "cam1_facial": {
-    "version": "v2.21",
+    "version": "v2.22",
     "fecha": "21/12/2026",
-    "cambios": "📲 Aviso de movimiento al tablero por ESP-NOW: el tablero lo guarda en su buzón y la app Red Local del móvil saca la notificación"
+    "cambios": "💓 Latido cada minuto al tablero (avisa si la cámara se cuelga o se apaga) y 🔁 aviso al arrancar con el motivo; para la app Red Local v3"
   },
   "cam1_facial_motor": {
-    "version": "v2.29",
+    "version": "v2.30",
     "fecha": "21/12/2026",
-    "cambios": "📲 Aviso de movimiento al tablero por ESP-NOW: el tablero lo guarda en su buzón y la app Red Local del móvil saca la notificación"
+    "cambios": "💓 Latido cada minuto al tablero (avisa si la cámara se cuelga o se apaga) y 🔁 aviso al arrancar con el motivo; para la app Red Local v3"
   },
   "tablero31_2": {
-    "version": "V_31_10_0",
+    "version": "V_31_11_0",
     "fecha": "21/12/2026",
-    "cambios": "🔔 Buzón de avisos (/avisos y página 🔔 Avisos): movimiento de las cámaras, temperatura alta/normal, cámara sin señal y reinicio; lo lee la app Red Local del móvil"
+    "cambios": "🔔 Avisos completos: botones con quién los cambió (touch, web, Alexa, mando, escena), escenas, cámara colgada / reiniciada, todas apagadas, RAM baja y WiFi; lista de cámaras para el filtro de la app"
   },
   "tablero-223": {
-    "version": "V_31_5_9_0-223",
+    "version": "V_31_5_10_0-223",
     "fecha": "21/12/2026",
-    "cambios": "🔔 Buzón de avisos (/avisos y página 🔔 Avisos): movimiento de las cámaras, temperatura alta/normal, cámara sin señal y reinicio; lo lee la app Red Local del móvil"
+    "cambios": "🔔 Avisos completos: botones con quién los cambió (touch, web, Alexa, mando, escena), escenas, cámara colgada / reiniciada, todas apagadas, RAM baja y WiFi; lista de cámaras para el filtro de la app"
   },
   "receptor_4reles": {
     "version": "4R v2.4",
