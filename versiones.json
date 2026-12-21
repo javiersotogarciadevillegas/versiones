@@ -1,44 +1,44 @@
 {
   "_nota": "Última versión de cada placa. Lo leen las páginas web de las placas para avisar de que hay una versión nueva. Solo números de versión: nada de código ni contraseñas. Cada cámara tiene su propia clave (desde el 16/12/2026).",
   "cam1": {
-    "version": "v1.8",
-    "fecha": "20/12/2026",
-    "cambios": "Probar componentes (/probar), resistencia del pin del PIR (Ninguna para el AM312) y señal invertida, botón ❓ AYUDA que abre el manual nuevo"
+    "version": "v1.9",
+    "fecha": "21/12/2026",
+    "cambios": "📲 Aviso de movimiento al tablero por ESP-NOW: el tablero lo guarda en su buzón y la app Red Local del móvil saca la notificación"
   },
   "cam1_motor": {
-    "version": "v1.16",
-    "fecha": "20/12/2026",
-    "cambios": "Probar componentes (/probar), resistencia del pin del PIR (Ninguna para el AM312) y señal invertida, botón ❓ AYUDA que abre el manual nuevo"
+    "version": "v1.17",
+    "fecha": "21/12/2026",
+    "cambios": "📲 Aviso de movimiento al tablero por ESP-NOW: el tablero lo guarda en su buzón y la app Red Local del móvil saca la notificación"
   },
   "cam1_ov3660": {
-    "version": "v1.18.2",
-    "fecha": "20/12/2026",
-    "cambios": "Probar componentes (/probar), resistencia del pin del PIR (Ninguna para el AM312) y señal invertida, botón ❓ AYUDA que abre el manual nuevo"
+    "version": "v1.19",
+    "fecha": "21/12/2026",
+    "cambios": "📲 Aviso de movimiento al tablero por ESP-NOW: el tablero lo guarda en su buzón y la app Red Local del móvil saca la notificación"
   },
   "esp32cam": {
-    "version": "v1.5-esp32cam",
-    "fecha": "20/12/2026",
-    "cambios": "Probar componentes (/probar), resistencia del pin del PIR (Ninguna para el AM312) y señal invertida, botón ❓ AYUDA que abre el manual nuevo"
+    "version": "v1.6-esp32cam",
+    "fecha": "21/12/2026",
+    "cambios": "📲 Aviso de movimiento al tablero por ESP-NOW: el tablero lo guarda en su buzón y la app Red Local del móvil saca la notificación"
   },
   "cam1_facial": {
-    "version": "v2.20",
-    "fecha": "20/12/2026",
-    "cambios": "Probar componentes (/probar), resistencia del pin del PIR (Ninguna para el AM312) y señal invertida, botón ❓ AYUDA que abre el manual nuevo"
+    "version": "v2.21",
+    "fecha": "21/12/2026",
+    "cambios": "📲 Aviso de movimiento al tablero por ESP-NOW: el tablero lo guarda en su buzón y la app Red Local del móvil saca la notificación"
   },
   "cam1_facial_motor": {
-    "version": "v2.28",
-    "fecha": "20/12/2026",
-    "cambios": "Probar componentes (/probar), resistencia del pin del PIR (Ninguna para el AM312) y señal invertida, botón ❓ AYUDA que abre el manual nuevo"
+    "version": "v2.29",
+    "fecha": "21/12/2026",
+    "cambios": "📲 Aviso de movimiento al tablero por ESP-NOW: el tablero lo guarda en su buzón y la app Red Local del móvil saca la notificación"
   },
   "tablero31_2": {
-    "version": "V_31_9_4",
-    "fecha": "20/12/2026",
-    "cambios": "❓ Botón AYUDA en la pantalla principal, manual al día y 🔀 Tablero 2: 18 botones más (B19-B36) con ESP-NOW, RF o infrarrojo a elegir; manual con fecha; 8 cámaras iguales con puertos del router según la IP; monitor también fuera de casa y botón 📺 MONITOR en la pantalla principal"
+    "version": "V_31_10_0",
+    "fecha": "21/12/2026",
+    "cambios": "🔔 Buzón de avisos (/avisos y página 🔔 Avisos): movimiento de las cámaras, temperatura alta/normal, cámara sin señal y reinicio; lo lee la app Red Local del móvil"
   },
   "tablero-223": {
-    "version": "V_31_5_8_4-223",
-    "fecha": "20/12/2026",
-    "cambios": "❓ Botón AYUDA en la pantalla principal, manual al día y 🔀 Tablero 2: 18 botones más (B19-B36) con ESP-NOW, RF o infrarrojo a elegir; manual con fecha; 8 cámaras iguales con puertos del router según la IP; monitor también fuera de casa y botón 📺 MONITOR en la pantalla principal"
+    "version": "V_31_5_9_0-223",
+    "fecha": "21/12/2026",
+    "cambios": "🔔 Buzón de avisos (/avisos y página 🔔 Avisos): movimiento de las cámaras, temperatura alta/normal, cámara sin señal y reinicio; lo lee la app Red Local del móvil"
   },
   "receptor_4reles": {
     "version": "4R v2.4",
