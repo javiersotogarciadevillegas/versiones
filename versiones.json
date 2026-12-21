@@ -31,14 +31,14 @@
     "cambios": "💓 Latido cada minuto al tablero (avisa si la cámara se cuelga o se apaga) y 🔁 aviso al arrancar con el motivo; para la app Red Local v3"
   },
   "tablero31_2": {
-    "version": "V_31_12_0",
+    "version": "V_31_13_0",
     "fecha": "21/12/2026",
-    "cambios": "📧 Correo de avisos (Gmail, hasta 3 destinatarios, casillas, agrupados, máx. 100/día) y orden /botonPon para los botones de las notificaciones de la app v4"
+    "cambios": "📱 Datos para la app v5: /estadoApp (tablero, botones, escenas, cámaras) y /tempHist (gráfica de 24 h); /botonPon con «cambiar» para el widget. Incluye el 📧 correo de avisos"
   },
   "tablero-223": {
-    "version": "V_31_5_11_0-223",
+    "version": "V_31_5_12_0-223",
     "fecha": "21/12/2026",
-    "cambios": "📧 Correo de avisos (Gmail, hasta 3 destinatarios, casillas, agrupados, máx. 100/día) y orden /botonPon para los botones de las notificaciones de la app v4"
+    "cambios": "📱 Datos para la app v5: /estadoApp (tablero, botones, escenas, cámaras) y /tempHist (gráfica de 24 h); /botonPon con «cambiar» para el widget. Incluye el 📧 correo de avisos"
   },
   "receptor_4reles": {
     "version": "4R v2.4",
