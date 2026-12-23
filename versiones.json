@@ -11,9 +11,9 @@
     "cambios": "💓 Latido cada minuto al tablero (avisa si la cámara se cuelga o se apaga) y 🔁 aviso al arrancar con el motivo; para la app Red Local v3"
   },
   "cam1_ov3660": {
-    "version": "v1.20",
-    "fecha": "21/12/2026",
-    "cambios": "💓 Latido cada minuto al tablero (avisa si la cámara se cuelga o se apaga) y 🔁 aviso al arrancar con el motivo; para la app Red Local v3"
+    "version": "v1.21",
+    "fecha": "23/12/2026",
+    "cambios": "🎞️ Vídeo más fluido: CPU a 240 MHz, 3 fotos en espera, 🎚️ calidad JPEG ajustable (se guarda) y contador de fluidez debajo del vídeo"
   },
   "esp32cam": {
     "version": "v1.7-esp32cam",
