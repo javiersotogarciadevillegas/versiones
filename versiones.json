@@ -31,14 +31,14 @@
     "cambios": "💓 Latido cada minuto al tablero (avisa si la cámara se cuelga o se apaga) y 🔁 aviso al arrancar con el motivo; para la app Red Local v3"
   },
   "tablero31_2": {
-    "version": "V_31_14_0",
-    "fecha": "21/12/2026",
-    "cambios": "🧪 Simulacro de avisos (/simulacro): avisos de prueba de todos los tipos y foto real de la cámara. Incluye datos para la app (/estadoApp, /tempHist) y 📧 correo de avisos"
+    "version": "V_31_14_1",
+    "fecha": "23/12/2026",
+    "cambios": "Arreglado el menú ☰: el apartado Sistema ya no queda cortado (se ven todas sus opciones). Incluye 🧪 simulacro, 📧 correo y datos para la app"
   },
   "tablero-223": {
-    "version": "V_31_5_13_0-223",
-    "fecha": "21/12/2026",
-    "cambios": "🧪 Simulacro de avisos (/simulacro): avisos de prueba de todos los tipos y foto real de la cámara. Incluye datos para la app (/estadoApp, /tempHist) y 📧 correo de avisos"
+    "version": "V_31_5_13_1-223",
+    "fecha": "23/12/2026",
+    "cambios": "Arreglado el menú ☰: el apartado Sistema ya no queda cortado (se ven todas sus opciones). Incluye 🧪 simulacro, 📧 correo y datos para la app"
   },
   "receptor_4reles": {
     "version": "4R v2.4",
